@@ -11,32 +11,32 @@ See the embedded `READ ME FIRST` for usage details.
 FYSA: list (and count) of used custom nodes:
 
 ```bash
-❯ fgrep cnr_id gkr_9.5_combined.json | tr '[:upper:]' '[:lower:]' | tr -s " " | sort | cut -d ":" -f 2 | uniq -c
+❯ fgrep cnr_id gkr_9.6_combined.json | tr '[:upper:]' '[:lower:]' | tr -s " " | sort | cut -d ":" -f 2 | uniq -c
    1  "cg-image-filter",
- 257  "comfy-core",
+ 270  "comfy-core",
    7  "comfy-image-saver",
    4  "comfy-mtb",
-  47  "comfyliterals",
+  52  "comfyliterals",
    1  "comfyui_controlnet_aux",
-  13  "comfyui_essentials",
+  14  "comfyui_essentials",
    6  "comfyui_lc_maskmaker_nodes",
-  54  "comfyui_lc123_nodes",
+  57  "comfyui_lc123_nodes",
    2  "comfyui_ultimatesdupscale",
-  37  "comfyui-crystools",
-  23  "comfyui-custom-scripts",
-   9  "comfyui-detail-daemon",
-  21  "comfyui-easy-use",
+  41  "comfyui-crystools",
+  27  "comfyui-custom-scripts",
+  10  "comfyui-detail-daemon",
+  24  "comfyui-easy-use",
    7  "comfyui-fbcnn",
-  27  "comfyui-image-saver",
+  28  "comfyui-image-saver",
    2  "comfyui-impact-pack",
-  40  "comfyui-kjnodes",
-  64  "comfyui-lora-manager",
+  42  "comfyui-kjnodes",
+  86  "comfyui-lora-manager",
    2  "comfyui-qwenvl",
    1  "comfyui-resolution-master",
    2  "comfyui-rmbg",
    1  "neons-style-explorer",
    8  "openai-api",
-  24  "rgthree-comfy",
+  27  "rgthree-comfy",
 ```
 
 ## "ModelTools"
