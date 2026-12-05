@@ -68,7 +68,8 @@ def text_value(ctype, body):
 # ---------------------------------------------------------------- analysis
 
 def jsize(obj):
-    return len(json.dumps(obj).encode("utf-8"))
+    # Compact size, so the parts add up regardless of how the file was written.
+    return len(json.dumps(obj, separators=(",", ":")).encode("utf-8"))
 
 
 def fmt(n):
@@ -103,14 +104,14 @@ def walk_strings(obj, path, out):
 
 def analyze_workflow(raw, top):
     wf = json.loads(raw)
-    total = len(raw.encode("utf-8"))
-    compact = len(json.dumps(wf, separators=(",", ":")).encode("utf-8"))
+    stored = len(raw.encode("utf-8"))
+    total = compact = jsize(wf)  # percentages below are of the compact size
     subgraphs = (wf.get("definitions") or {}).get("subgraphs") or []
     sg_by_id = {s.get("id"): s for s in subgraphs}
 
-    print(f"\n=== workflow: {fmt(total)} ({total:,} bytes) ===")
+    print(f"\n=== workflow: {fmt(stored)} ({stored:,} bytes) ===")
     print(f"  root nodes: {len(wf.get('nodes', []))}, subgraph definitions: {len(subgraphs)}")
-    print(f"  whitespace overhead (vs. compact JSON): {fmt(total - compact)} ({pct(total - compact, total).strip()})")
+    print(f"  whitespace overhead (vs. compact JSON): {fmt(stored - compact)} ({pct(stored - compact, stored).strip()})")
 
     print("\n-- Top-level sections")
     for k, v in sorted(wf.items(), key=lambda kv: -jsize(kv[1])):
@@ -200,7 +201,7 @@ def analyze_workflow(raw, top):
     named = by_field.get("widgets_values_named", 0)
     if named:
         print(f"\nNote: 'widgets_values_named' ({fmt(named)}) repeats every widget value a second time"
-              " (added by a frontend extension), so long prompt text is stored twice per node.")
+              " by name (written by the ComfyUI frontend itself), so long prompt text is stored twice per node.")
 
 
 def process(path, drop, in_place, list_only, analyze=False, top=15):

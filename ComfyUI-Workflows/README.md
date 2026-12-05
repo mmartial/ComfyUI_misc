@@ -11,33 +11,33 @@ See the embedded `READ ME FIRST` for usage details.
 FYSA: list (and count) of used custom nodes:
 
 ```bash
-❯ fgrep cnr_id gkr_9.7_combined.json | tr '[:upper:]' '[:lower:]' | tr -s " " | sort | cut -d ":" -f 2 | uniq -c
+❯ fgrep cnr_id gkr_9.8_combined.json | tr '[:upper:]' '[:lower:]' | tr -s " " | sort | cut -d ":" -f 2 | uniq -c
    1  "bkwildcards",
    1  "cg-image-filter",
- 281  "comfy-core",
-   7  "comfy-image-saver",
+ 338  "comfy-core",
+  22  "comfy-image-saver",
    4  "comfy-mtb",
-  52  "comfyliterals",
+  51  "comfyliterals",
    1  "comfyui_controlnet_aux",
-  14  "comfyui_essentials",
+   9  "comfyui_essentials",
    6  "comfyui_lc_maskmaker_nodes",
-  71  "comfyui_lc123_nodes",
+ 110  "comfyui_lc123_nodes",
    2  "comfyui_ultimatesdupscale",
-  49  "comfyui-crystools",
-  25  "comfyui-custom-scripts",
-  10  "comfyui-detail-daemon",
-  25  "comfyui-easy-use",
+   1  "comfyui-ai-prompt-editor",
+  46  "comfyui-crystools",
+   9  "comfyui-custom-scripts",
+  26  "comfyui-easy-use",
    7  "comfyui-fbcnn",
-  28  "comfyui-image-saver",
-   2  "comfyui-impact-pack",
-  43  "comfyui-kjnodes",
-  85  "comfyui-lora-manager",
+  13  "comfyui-image-saver",
+   1  "comfyui-impact-pack",
+  49  "comfyui-kjnodes",
+  76  "comfyui-lora-manager",
    2  "comfyui-qwenvl",
-   1  "comfyui-resolution-master",
    2  "comfyui-rmbg",
-   1  "neons-style-explorer",
+  12  "kikotools",
    8  "openai-api",
-  27  "rgthree-comfy",
+  32  "rgthree-comfy",
+   1  "sd-comfyui-style-organizer",
 ```
 
 ## "ModelTools"
@@ -48,27 +48,28 @@ See the embedded `READ ME FIRST` for usage details.
 FYSA: list (and count) of used custom nodes:
 
 ```bash
-❯ fgrep cnr_id gkr_9.4_ModelTools.json | tr '[:upper:]' '[:lower:]' | tr -s " " | sort | cut -d ":" -f 2 | uniq -c
+❯ fgrep cnr_id gkr_9.8_ModelTools.json | tr '[:upper:]' '[:lower:]' | tr -s " " | sort | cut -d ":" -f 2 | uniq -c
    1  "cg-image-filter",
-  71  "comfy-core",
+  62  "comfy-core",
    4  "comfy-image-saver",
    3  "comfy-mtb",
    5  "comfyliterals",
-   4  "comfyui_essentials",
+   1  "comfyui_essentials",
    1  "comfyui_lc_maskmaker_nodes",
-  22  "comfyui_lc123_nodes",
+  32  "comfyui_lc123_nodes",
    2  "comfyui_ultimatesdupscale",
    4  "comfyui-crystools",
-  14  "comfyui-custom-scripts",
+   8  "comfyui-custom-scripts",
    1  "comfyui-detail-daemon",
   43  "comfyui-easy-use",
    3  "comfyui-fbcnn",
-  17  "comfyui-image-saver",
+   8  "comfyui-image-saver",
   15  "comfyui-impact-pack",
-  15  "comfyui-kjnodes",
+  12  "comfyui-kjnodes",
    9  "comfyui-lora-manager",
    1  "comfyui-rmbg",
-  21  "rgthree-comfy",
+   1  "kikotools",
+  18  "rgthree-comfy",
 ```
 
 ## "AltModelResampler"
@@ -77,22 +78,22 @@ Designed to be used with any image, this workflow will allow resampling of the i
 See the embedded `READ ME FIRST` for usage details.
 
 ```bash
-❯ fgrep cnr_id gkr_9.4_AltModelResampler.json | tr '[:upper:]' '[:lower:]' | tr -s " " | sort | cut -d ":" -f 2 | uniq -c
-  69  "comfy-core",
+❯ fgrep cnr_id gkr_9.8_AltModelResampler.json | tr '[:upper:]' '[:lower:]' | tr -s " " | sort | cut -d ":" -f 2 | uniq -c
+  52  "comfy-core",
    1  "comfy-mtb",
   12  "comfyliterals",
    1  "comfyui_controlnet_aux",
-   7  "comfyui_essentials",
+   1  "comfyui_essentials",
    1  "comfyui_lc_maskmaker_nodes",
-  15  "comfyui_lc123_nodes",
+  23  "comfyui_lc123_nodes",
    6  "comfyui-crystools",
-  18  "comfyui-custom-scripts",
+   6  "comfyui-custom-scripts",
    1  "comfyui-detail-daemon",
    6  "comfyui-easy-use",
    2  "comfyui-fbcnn",
-  25  "comfyui-image-saver",
+   7  "comfyui-image-saver",
    4  "comfyui-impact-pack",
-  23  "comfyui-kjnodes",
+  17  "comfyui-kjnodes",
   13  "comfyui-lora-manager",
    2  "contextanchoredtilerefine",
    5  "rgthree-comfy",
