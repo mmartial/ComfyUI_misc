@@ -11,32 +11,30 @@ See the embedded `READ ME FIRST` for usage details.
 FYSA: list (and count) of used custom nodes:
 
 ```bash
-❯ fgrep cnr_id gkr_9.8_combined.json | tr '[:upper:]' '[:lower:]' | tr -s " " | sort | cut -d ":" -f 2 | uniq -c
+❯ fgrep cnr_id gkr_9.9_combined.json | tr '[:upper:]' '[:lower:]' | tr -s " " | sort | cut -d ":" -f 2 | uniq -c
    1  "bkwildcards",
    1  "cg-image-filter",
- 338  "comfy-core",
-  22  "comfy-image-saver",
+ 351  "comfy-core",
    4  "comfy-mtb",
-  51  "comfyliterals",
    1  "comfyui_controlnet_aux",
    9  "comfyui_essentials",
-   6  "comfyui_lc_maskmaker_nodes",
- 110  "comfyui_lc123_nodes",
+   8  "comfyui_lc_maskmaker_nodes",
+ 119  "comfyui_lc123_nodes",
    2  "comfyui_ultimatesdupscale",
    1  "comfyui-ai-prompt-editor",
   46  "comfyui-crystools",
    9  "comfyui-custom-scripts",
-  26  "comfyui-easy-use",
+ 116  "comfyui-easy-use",
    7  "comfyui-fbcnn",
-  13  "comfyui-image-saver",
-   1  "comfyui-impact-pack",
-  49  "comfyui-kjnodes",
-  76  "comfyui-lora-manager",
+  21  "comfyui-image-saver",
+  52  "comfyui-kjnodes",
+  99  "comfyui-lora-manager",
    2  "comfyui-qwenvl",
    2  "comfyui-rmbg",
-  12  "kikotools",
+   1  "contextanchoredtilerefine",
+   3  "kikotools",
    8  "openai-api",
-  32  "rgthree-comfy",
+  30  "rgthree-comfy",
    1  "sd-comfyui-style-organizer",
 ```
 
